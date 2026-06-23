@@ -1,0 +1,6 @@
+{
+  "name": "FuelZip",
+  "description": "An on-demand premium fuel delivery platform serving diesel and petrol to vehicles, offices, and generators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
